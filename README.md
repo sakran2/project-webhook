@@ -1,4 +1,4 @@
-# Food Project Webhook
+# Project Webhook
 
 LINE Messaging API webhook server for food-related chatbot written in Go.
 
